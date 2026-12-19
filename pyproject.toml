@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rahw-lab"
+version = "0.1.0"
+description = "Toy simulation of RAhW weighted confidence-set aggregation (arXiv:2612.23955) with exact coupling distributions and an LP oracle over the coupling polytope"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["rahw_lab*"]
